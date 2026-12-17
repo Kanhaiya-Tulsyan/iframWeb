@@ -53,7 +53,11 @@
 	window.a = 1;
 </script>
 
-
+<script>
+	window.Wingify = window.Wingify || [];
+	Wingify.event = Wingify.event || function () {Wingify.push(['event'].concat([].slice.call(arguments)))};
+	Wingify.event('test')
+</script>
 	
  <script>
   (function () {
